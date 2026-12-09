@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T02:32:48.036Z",
-  "finishedAt": "2026-12-09T02:32:51.092Z",
-  "totalRecords": 6048,
+  "generatedAt": "2026-12-09T16:29:09.634Z",
+  "finishedAt": "2026-12-09T16:29:20.193Z",
+  "totalRecords": 5648,
   "bySource": {
     "disease.sh": 64,
     "Nextstrain": 1,
@@ -9,7 +9,6 @@
     "JHU Measles Tracker": 538,
     "WastewaterSCAN": 400,
     "Curated": 18,
-    "CDC NNDSS": 400,
     "HDX / WHO DON outbreaks": 3568,
     "WHO GHO": 79,
     "World Bank": 120,
@@ -17,10 +16,10 @@
     "Historical": 20
   },
   "byStatus": {
-    "current": 2411,
+    "current": 2011,
     "historical": 3637
   },
-  "measlesCount": 1151,
+  "measlesCount": 751,
   "covidCount": 1283,
   "sourcesIncorporated": {
     "WHO Disease Outbreak News API": "live pull",
