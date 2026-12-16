@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T08:00:30.285Z",
-  "finishedAt": "2026-12-16T08:02:49.096Z",
-  "totalRecords": 5201,
+  "generatedAt": "2026-12-16T18:54:29.681Z",
+  "finishedAt": "2026-12-16T18:54:33.156Z",
+  "totalRecords": 6061,
   "bySource": {
     "disease.sh": 64,
     "WHO DON": 40,
@@ -12,14 +12,15 @@
     "CDC NNDSS": 400,
     "HDX / WHO DON outbreaks": 3568,
     "WHO GHO": 79,
-    "World Bank": 60,
+    "World Bank": 120,
+    "CDC NORS": 800,
     "Historical": 20
   },
   "byStatus": {
-    "current": 2364,
-    "historical": 2837
+    "current": 2424,
+    "historical": 3637
   },
-  "measlesCount": 1104,
+  "measlesCount": 1164,
   "covidCount": 1283,
   "sourcesIncorporated": {
     "WHO Disease Outbreak News API": "live pull",
