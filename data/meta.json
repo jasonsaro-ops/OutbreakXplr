@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T14:21:35.016Z",
-  "finishedAt": "2026-12-17T14:21:37.188Z",
+  "generatedAt": "2026-12-17T19:42:40.132Z",
+  "finishedAt": "2026-12-17T19:42:42.499Z",
   "totalRecords": 6023,
   "bySource": {
     "disease.sh": 64,
+    "Nextstrain": 1,
     "JHU Measles Tracker": 553,
     "WHO DON": 40,
-    "Nextstrain": 1,
     "WastewaterSCAN": 400,
     "Curated": 18,
     "CDC NNDSS": 400,
